@@ -24,5 +24,6 @@
   "2026-10-18-00": "src/posts/政治评论几条原则.dj",
   "2026-03-28-00": "src/posts/无聊的人和无趣的人.dj",
   "2026-05-17-00": "src/posts/浅显利益论.dj",
-  "2025-11-16-00": "src/posts/添加NMP播放器.dj"
+  "2025-11-16-00": "src/posts/添加NMP播放器.dj",
+  "template": "src/posts/文章模板.dj"
 }
