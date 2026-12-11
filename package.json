@@ -1,0 +1,11 @@
+{
+  "name": "blog-source",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gen-index": "node gen-index.mjs"
+  },
+  "dependencies": {
+    "js-yaml": "^5.5.1"
+  }
+}
