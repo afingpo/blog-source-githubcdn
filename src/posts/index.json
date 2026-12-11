@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 {
   "2025Essay": "src/posts/2025Essay.dj",
   "2026Essay": "src/posts/2026Essay.dj",
@@ -27,3 +28,326 @@
   "2025-11-16-00": "src/posts/添加NMP播放器.dj",
   "template": "src/posts/文章模板.dj"
 }
+=======
+[
+  {
+    "slug": "2026-12-05-00",
+    "path": "src/posts/戒严声明.dj",
+    "title": "戒严声明",
+    "published": "2026-12-05",
+    "updated": null,
+    "desc": "",
+    "tags": [],
+    "category": ""
+  },
+  {
+    "slug": "2026-11-06-00",
+    "path": "src/posts/周记：初三开学第六、七、八、九、十周.dj",
+    "title": "周记：开学第六、七、八、九、十周",
+    "published": "2026-11-06",
+    "updated": null,
+    "desc": "p.s. 这已经不能算周记了，这是月记。",
+    "tags": [
+      "周记",
+      "初三"
+    ],
+    "category": "周记小记"
+  },
+  {
+    "slug": "2026-10-18-00",
+    "path": "src/posts/政治评论几条原则.dj",
+    "title": "政治评论几条原则",
+    "published": "2026-10-18",
+    "updated": null,
+    "desc": "",
+    "tags": [
+      "闲谈",
+      "政治"
+    ],
+    "category": "杂谈随笔"
+  },
+  {
+    "slug": "2026-10-06-00",
+    "path": "src/posts/周记：初三开学第四、五周、及十一假期.dj",
+    "title": "周记：开学第四、五周、及十一假期",
+    "published": "2026-10-06",
+    "updated": null,
+    "desc": "什么？你说第三周呢？那周开运动会，实在没啥写的:D",
+    "tags": [
+      "初三",
+      "开学",
+      "周记"
+    ],
+    "category": "周记小记"
+  },
+  {
+    "slug": "2026-09-14-00",
+    "path": "src/posts/周记：初三开学第一、二周.dj",
+    "title": "周记：开学第一、二周",
+    "published": "2026-09-14",
+    "updated": null,
+    "desc": "",
+    "tags": [
+      "周记",
+      "初三",
+      "开学"
+    ],
+    "category": "周记小记"
+  },
+  {
+    "slug": "2026-09-06-00",
+    "path": "src/posts/博客如何写文章.dj",
+    "title": "博客如何写文章",
+    "published": "2026-09-06",
+    "updated": null,
+    "desc": "",
+    "tags": [
+      "闲谈",
+      "写作",
+      "博客",
+      "博文"
+    ],
+    "category": "杂谈随笔"
+  },
+  {
+    "slug": "2026-08-07-00",
+    "path": "src/posts/8个月的钢笔使用感想.dj",
+    "title": "8个月的钢笔使用感想",
+    "published": "2026-08-07",
+    "updated": null,
+    "desc": "",
+    "tags": [
+      "闲谈"
+    ],
+    "category": "杂谈随笔"
+  },
+  {
+    "slug": "2026-07-08-00",
+    "path": "src/posts/Linux问题/index.dj",
+    "title": "针对于Win用户与Linux用户的战争问题",
+    "published": "2026-07-08",
+    "updated": null,
+    "desc": "缘起一则视频，不禁让我以批判的态度写下了这篇文章，但最后发现，可能有问题的人——是我",
+    "tags": [
+      "闲谈"
+    ],
+    "category": "杂谈随笔"
+  },
+  {
+    "slug": "2026-07-07-00",
+    "path": "src/posts/夏雨自读.dj",
+    "title": "夏雨自读",
+    "published": "2026-07-07",
+    "updated": null,
+    "desc": "",
+    "tags": [
+      "闲谈"
+    ],
+    "category": "杂谈随笔"
+  },
+  {
+    "slug": "2026-06-26-00",
+    "path": "src/posts/初中最后的地生.dj",
+    "title": "初中最后的地生",
+    "published": "2026-06-26",
+    "updated": "2026-07-01",
+    "desc": "时光流逝的飞快，不知不觉间，初二便过去了。",
+    "tags": [
+      "闲谈"
+    ],
+    "category": "杂谈随笔"
+  },
+  {
+    "slug": "2026-06-25-00",
+    "path": "src/posts/凌侮行径的本质探讨.dj",
+    "title": "凌侮行径的本质探讨",
+    "published": "2026-06-25",
+    "updated": null,
+    "desc": "",
+    "tags": [
+      "闲谈"
+    ],
+    "category": "杂谈随笔"
+  },
+  {
+    "slug": "2026-06-05-00",
+    "path": "src/posts/我对开源软件与自由软件的看法.dj",
+    "title": "我对开源软件与自由软件的看法",
+    "published": "2026-06-05",
+    "updated": null,
+    "desc": "读了GNU的文章后，才知道原来开源软件和自由软件并不一样，我必须要重新梳理下我的思绪了。",
+    "tags": [
+      "闲谈"
+    ],
+    "category": "杂谈随笔"
+  },
+  {
+    "slug": "2026-05-30-00",
+    "path": "src/posts/我对当代编程的理解.dj",
+    "title": "如何分类现代编程方法？我对当代编程的理解",
+    "published": "2026-05-30",
+    "updated": null,
+    "desc": "",
+    "tags": [
+      "闲谈"
+    ],
+    "category": "杂谈随笔"
+  },
+  {
+    "slug": "2026-05-24-00",
+    "path": "src/posts/我们必须正确认识AI在开发中的作用.dj",
+    "title": "我们必须正确认识AI在开发中的作用",
+    "published": "2026-05-24",
+    "updated": null,
+    "desc": "",
+    "tags": [
+      "闲谈"
+    ],
+    "category": "杂谈随笔"
+  },
+  {
+    "slug": "2026-05-17-00",
+    "path": "src/posts/浅显利益论.dj",
+    "title": "浅显利益论",
+    "published": "2026-05-17",
+    "updated": null,
+    "desc": "",
+    "tags": [
+      "闲谈"
+    ],
+    "category": "杂谈随笔"
+  },
+  {
+    "slug": "2026-05-15-00",
+    "path": "src/posts/如何选择大厂与小厂服务.dj",
+    "title": "稳定性与价格——深思如何选择“大厂”与“小厂”服务",
+    "published": "2026-05-15",
+    "updated": null,
+    "desc": "",
+    "tags": [],
+    "category": "杂谈随笔"
+  },
+  {
+    "slug": "2026-04-11-00",
+    "path": "src/posts/何为学·为何学.dj",
+    "title": "何为学，为何学",
+    "published": "2026-04-11",
+    "updated": null,
+    "desc": "",
+    "tags": [
+      "刊文"
+    ],
+    "category": "杂谈随笔"
+  },
+  {
+    "slug": "2026-03-28-00",
+    "path": "src/posts/无聊的人和无趣的人.dj",
+    "title": "无聊的人和无趣的人",
+    "published": "2026-03-28",
+    "updated": null,
+    "desc": "",
+    "tags": [
+      "刊文"
+    ],
+    "category": "杂谈随笔"
+  },
+  {
+    "slug": "2026Essay",
+    "path": "src/posts/2026Essay.dj",
+    "title": "丙午杂言",
+    "published": "2026-03-12",
+    "updated": "2026-03-19",
+    "desc": "订2026年（实丙午马年）稿",
+    "tags": [
+      "订年散稿"
+    ],
+    "category": "杂谈随笔"
+  },
+  {
+    "slug": "2026-02-05-00",
+    "path": "src/posts/Proot内播放音频.dj",
+    "title": "Termux在Proot内播放音频文件的问题",
+    "published": "2026-02-05",
+    "updated": "2026-05-02",
+    "desc": "昨天，我突发奇想打算找个TUI播放器在Termux的Arch里使用，但是，发生了一些令人不悦的小插曲。",
+    "tags": [
+      "Linux",
+      "Termux"
+    ],
+    "category": "日常折腾"
+  },
+  {
+    "slug": "2026-01-12-00",
+    "path": "src/posts/LeanCloud停服.dj",
+    "title": "LeanCloud 停服: 一次关于服务选择的思考",
+    "published": "2026-01-12",
+    "updated": "2026-05-02",
+    "desc": "LeanCloud 宣布一年后停止对外服务。看到通知时，我第一时间想到：Valine用户怎么办？",
+    "tags": [],
+    "category": "杂谈随笔"
+  },
+  {
+    "slug": "2025Essay",
+    "path": "src/posts/2025Essay.dj",
+    "title": "乙巳杂言",
+    "published": "2025-05-19",
+    "updated": "2025-12-10",
+    "desc": "订2025年（实乙巳蛇年）稿",
+    "tags": [
+      "订年散稿"
+    ],
+    "category": "杂谈随笔"
+  },
+  {
+    "slug": "2025-11-29-00",
+    "path": "src/posts/Zellij体验.dj",
+    "title": "记一次使用Zellij的体验",
+    "published": "2025-11-29",
+    "updated": "2026-05-02",
+    "desc": "",
+    "tags": [
+      "Termux",
+      "Linux"
+    ],
+    "category": "日常折腾"
+  },
+  {
+    "slug": "2025-11-16-00",
+    "path": "src/posts/添加NMP播放器.dj",
+    "title": "给fuwari添加NMP播放器",
+    "published": "2025-11-16",
+    "updated": "2026-05-02",
+    "desc": "",
+    "tags": [
+      "Blog",
+      "Astro",
+      "Fuwari"
+    ],
+    "category": "博客改造"
+  },
+  {
+    "slug": "2025-06-29-00",
+    "path": "src/posts/Hexo博客搭建.dj",
+    "title": "Hexo博客搭建之从入门到入土",
+    "published": "2025-06-29",
+    "updated": "2026-05-02",
+    "desc": "介绍如何搭建Hexo博客",
+    "tags": [
+      "Hexo",
+      "博客",
+      "Web"
+    ],
+    "category": "博客改造"
+  },
+  {
+    "slug": "2025-06-29-01",
+    "path": "src/posts/Termux包.dj",
+    "title": "[过时] Termux:通用基础包",
+    "published": "2025-06-29",
+    "updated": "2025-09-07",
+    "desc": "",
+    "tags": [],
+    "category": "日常折腾"
+  }
+]
+>>>>>>> 3c3e047 (feat: 1. 更新index.json、添加更多信息)
